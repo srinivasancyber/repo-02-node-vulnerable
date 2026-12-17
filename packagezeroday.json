@@ -1,0 +1,11 @@
+{
+  "name": "zero-vulnerability-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal package for testing Trivy zero-vulnerability detection",
+  "scripts": {
+    "test": "node -e \"console.log('Zero-dependency test passed')\""
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
