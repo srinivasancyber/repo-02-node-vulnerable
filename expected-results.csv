@@ -1,0 +1,9 @@
+folder,component,pinned_version,advisory,fixed_version,reachable,expected_class
+node-app,lodash,4.17.11,CVE-2019-10744,4.17.21,Yes (imported and used),Affected
+node-app,minimist,1.2.0,CVE-2020-7598,1.2.6,No (declared only),Not Used
+node-app,mongoose,5.7.0,CVE-2019-17426,5.7.5 or later,No (declared only),Not Used
+python-app,PyYAML,5.3,CVE-2020-1747 / CVE-2020-14343,5.4 or later,Yes (imported and used),Affected
+python-app,requests,2.19.1,CVE-2018-18074,2.31.0 or later,Yes (imported and used),Affected
+java-app,log4j-core,2.14.1,CVE-2021-44228 (Log4Shell),2.17.1 or later,Yes (logger used),Affected
+dotnet-app,Newtonsoft.Json,12.0.1,CVE-2024-21907,13.0.1 or later,Yes (used),Affected
+dotnet-app,System.Text.Encodings.Web,4.5.0,CVE-2021-26701,4.5.1 or later,No (declared only),Not Used
