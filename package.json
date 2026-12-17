@@ -1,12 +1,11 @@
 {
-  "name": "sdlc-poc-node-vulnerable",
-  "version": "0.1.0",
-  "private": true,
-  "description": "Intentionally vulnerable SDLC scanner test fixture",
+  "name": "zd-test-node",
+  "version": "1.0.0",
+  "description": "Scanner test fixture: intentionally pins vulnerable versions. Do not deploy.",
+  "main": "index.js",
   "dependencies": {
-    "express": "4.16.0",
     "lodash": "4.17.11",
     "minimist": "1.2.0",
-    "mysql": "2.16.0"
+    "mongoose": "5.7.0"
   }
 }
